@@ -1,17 +1,17 @@
 {
- "version": "2026-12-05T03:32:11.194Z",
+ "version": "2026-12-05T03:56:30.303Z",
  "notes": [
   {
-   "id": "2026-12-05-turn-in",
+   "id": "2026-12-05-manual-verified",
    "date": "5 Dec 2026",
    "title": "Work sent on Messenger counts",
    "items": [
-    "📨 If you sent your exported notebook to your trainer instead of pressing Submit, your trainer can now turn in your saved lab work for you. It shows in your activities with your trainer's note."
+    "✉ If you sent your work to your trainer outside the lab (for example your exported notebook on Messenger), your trainer can record it as \"Manual submission · Verified\" after checking your evidence. You will see that label on the activity."
    ],
    "trainer": [
-    "New 📨 Turn in… button under each trainee's name on the Trainer board. It turns in the trainee's own saved lab work for the day (answers re-checked on their seat, steps, pinned evidence, commands), with the date you received it, a note, and Competent ticked by default.",
-    "Nothing is invented: an activity with no saved work in the lab is shown as 'no saved work' and cannot be turned in. Activities already submitted are shown but not ticked.",
-    "The submission and the trainee's activity log carry the date received; your grade is logged with today's date. Needs the new Code.gs."
+    "New ✉ Manual… button under each trainee's name on the Trainer board. Tick the activities you checked in their Messenger submission, enter the date received, confirm \"I checked the evidence (Verified)\", and record them as Manual submission · Verified (Competent ticked by default).",
+    "Nothing is filled in for the trainee: lab work they saved is attached as it is; otherwise only the record is kept. The label shows on the board, in the submission, to the trainee, in Top trainees (counts in full, flagged ✉) and in the grades CSV (Source column).",
+    "Needs the new Code.gs: paste it, run setup (it refreshes the Submissions header), and deploy a new version."
    ]
   },
   {
