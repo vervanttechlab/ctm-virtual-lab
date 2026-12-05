@@ -1,6 +1,18 @@
 {
- "version": "2026-12-05T00:00:51.477Z",
+ "version": "2026-12-05T01:03:17.054Z",
  "notes": [
+  {
+   "id": "2026-12-05-top-trainees",
+   "date": "5 Dec 2026",
+   "title": "Top trainees for your trainer",
+   "items": [
+    "🏆 Your trainer can now see the class ranking: how far each trainee has gone in the day's activities, with their submissions and lab work."
+   ],
+   "trainer": [
+    "New Top trainees page (🏆 Top 15 on the Trainer board, or Top trainees in the side menu). For each trainee it shows progress %, activities finished, submitted, Competent, answer checks (best score), commands, evidence, videos, time active and the latest activity, ranked best first. It fits on one screen, ready for a screenshot.",
+    "Choose a day or All days, and Top 10, 15, 20 or Everyone. It uses the activity log the lab already keeps: no Code.gs change beyond the one for the board's day button."
+   ]
+  },
   {
    "id": "2026-12-05-day-competent",
    "date": "5 Dec 2026",
@@ -25,20 +37,6 @@
    ],
    "trainer": [
     "Days no longer unlock one by one. Use Settings › Open Days in the Sheet to control which days' Activities trainees can do. No Code.gs change is needed."
-   ]
-  },
-  {
-   "id": "2026-11-19-share-fill",
-   "date": "19 Nov 2026",
-   "title": "Shared activities open ready to submit",
-   "items": [
-    "🤝 When a teammate shares an activity, opening it takes you straight to the activity (the demo video is skipped; watch it any time with the Demo video button).",
-    "Your worksheet is filled in with your teammate's answers and their finished steps, and the lab shows Submit now.",
-    "If you already typed your own answers, the lab asks before replacing them."
-   ],
-   "trainer": [
-    "Copied steps are logged with the copied answers, and copies are still flagged ⧉ COPIED on the board. Seat-specific answers (N.4) are still not copied.",
-    "Copying steps needs the updated Code.gs: paste it, run setup, and deploy a new version."
    ]
   }
  ]
