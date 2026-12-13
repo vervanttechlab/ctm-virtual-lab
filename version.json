@@ -1,6 +1,18 @@
 {
- "version": "2026-12-13T01:46:17.699Z",
+ "version": "2026-12-13T02:02:00.912Z",
  "notes": [
+  {
+   "id": "2026-12-13-posttest-status",
+   "date": "13 Dec 2026",
+   "title": "Post-Test status",
+   "items": [
+    "📝 Day 10 now shows the status of your Post-Test: opens soon, open, in progress or submitted. After you submit, it shows the date and time your answers were received."
+   ],
+   "trainer": [
+    "Class report now has Day 10 · Post-Test: who passed, who has not taken it yet, the scores and rule problems, and an Allow retake button for each trainee.",
+    "The Trainer board shows whether the Post-Test exam is OPEN or CLOSED and how many trainees have submitted. To connect it: paste the new Code.gs in the batch's lab Sheet, run setup, paste the Post-Test Sheet link in Settings > Post-Test Sheet URL, and deploy a new version."
+   ]
+  },
   {
    "id": "2026-12-13-assessment",
    "date": "13 Dec 2026",
@@ -27,20 +39,6 @@
     "Nothing is filled in for the trainee: lab work they saved is attached as it is; otherwise only the record is kept. The label shows on the board, in the submission, to the trainee, in Top trainees (counts in full, flagged ✉) and in the grades CSV (Source column).",
     "Opening a Manual submission · Verified record on the board shows the trainee's seat answer key (labelled \"answer key for seat N, verified by the trainer against the Messenger submission\"), every step verified and the evidence check, ready to print. The answer key for every seat is checked by the lab's own graders.",
     "Needs the new Code.gs: paste it, run setup (it refreshes the Submissions header), and deploy a new version."
-   ]
-  },
-  {
-   "id": "2026-12-05-top-trainees",
-   "date": "5 Dec 2026",
-   "title": "Top trainees for your trainer",
-   "items": [
-    "🏆 Your trainer can now see a class ranking based on your real lab work: steps done, correct answers, and the evidence you pin. Pin evidence for each activity!"
-   ],
-   "trainer": [
-    "New Top trainees page (🏆 Top 15 on the Trainer board, or Top trainees in the side menu): one screen, ready for a screenshot. Choose a day or All days, and Top 10, 15, 20 or Everyone.",
-    "Ranked by a Work score (0–100) built only from the evidence of real work. For each activity: steps done (40), correct answers re-checked on the trainee's own seat out of every answer (40), and at least one evidence pinned (20). Ties: more evidence, then more commands.",
-    "A Competent verdict or the board's ✓ Day C does not raise the rank; the verdicts are shown in their own column.",
-    "Needs the new Code.gs (the class log now carries the worksheet answers). Until it is deployed, the answers come from each trainee's latest submission."
    ]
   }
  ]
